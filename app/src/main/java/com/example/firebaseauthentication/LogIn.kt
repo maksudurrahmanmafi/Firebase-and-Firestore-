@@ -5,18 +5,17 @@ import android.os.Bundle
 import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
-import androidx.core.view.ViewCompat
-import androidx.core.view.WindowInsetsCompat
-import com.example.firebaseauthentication.databinding.ActivityMainBinding
+import com.example.firebaseauthentication.databinding.ActivityLogInBinding
+
 import com.google.firebase.auth.FirebaseAuth
 
-class MainActivity : AppCompatActivity() {
-    lateinit var binding :ActivityMainBinding
+class LogIn : AppCompatActivity() {
+    lateinit var binding :ActivityLogInBinding
     lateinit var auth :FirebaseAuth
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
-        binding = ActivityMainBinding.inflate(layoutInflater)
+        binding = ActivityLogInBinding.inflate(layoutInflater)
         auth = FirebaseAuth.getInstance()
         setContentView(binding.root)
         binding.btnSingup.setOnClickListener {

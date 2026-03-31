@@ -5,8 +5,6 @@ import android.os.Bundle
 import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
-import androidx.core.view.ViewCompat
-import androidx.core.view.WindowInsetsCompat
 import com.example.firebaseauthentication.databinding.ActivitySignUpBinding
 import com.google.firebase.auth.FirebaseAuth
 
@@ -21,7 +19,7 @@ class SignUp : AppCompatActivity() {
         setContentView(binding.root)
 
         binding.loginText.setOnClickListener {
-            startActivity(Intent(this,MainActivity::class.java))
+            startActivity(Intent(this,LogIn::class.java))
         }
         binding.signupBtn.setOnClickListener {
             val name = binding.nameEt.text.toString().trim()
